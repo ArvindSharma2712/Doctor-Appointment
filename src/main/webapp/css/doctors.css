@@ -1,0 +1,84 @@
+/* All Doctors Page Layout */
+.doctors-page-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+
+@media (min-width: 768px) {
+    .doctors-page-container {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+.doctors-sidebar {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+    .doctors-sidebar {
+        width: 250px;
+        flex-shrink: 0;
+    }
+}
+
+.speciality-filter {
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.3rem;
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    background: var(--white);
+    display: block;
+}
+
+.speciality-filter:hover {
+    background-color: var(--bg-color);
+    border-color: var(--text-muted);
+}
+
+.speciality-filter.active {
+    background-color: var(--primary-light);
+    border-color: var(--primary-color);
+    color: var(--text-dark);
+}
+
+.browse-text {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.doctors-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctors-main .doctors-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .doctors-main .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .doctors-main .doctors-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.doctors-main .doctor-card .img-wrapper {
+    height: 220px;
+}

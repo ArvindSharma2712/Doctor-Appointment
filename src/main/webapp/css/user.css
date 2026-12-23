@@ -1,0 +1,213 @@
+/* User Pages CSS */
+.profile-dropdown-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+.profile-dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 0;
+    background-color: var(--white);
+    min-width: 190px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    z-index: 1000;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+.profile-dropdown-container.open .profile-dropdown-menu {
+    display: block;
+}
+.profile-dropdown-item {
+    color: var(--text-dark);
+    padding: 0.75rem 1.25rem;
+    text-decoration: none;
+    display: block;
+    font-size: 0.95rem;
+    transition: background 0.3s;
+}
+.profile-dropdown-item:hover {
+    background-color: var(--primary-light);
+}
+
+/* Appointment List */
+.page-title-left {
+    font-size: 1.25rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.appt-list-container {
+    max-width: 900px;
+    margin-bottom: 5rem;
+}
+.appt-item {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+@media(min-width: 768px) {
+    .appt-item {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+.appt-doc-img {
+    width: 150px;
+    height: 180px;
+    background: var(--primary-light);
+    margin-bottom: 1rem;
+}
+@media(min-width: 768px) {
+    .appt-doc-img {
+        margin-bottom: 0;
+        margin-right: 1.5rem;
+        flex-shrink: 0;
+    }
+}
+.appt-doc-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+.appt-info {
+    flex: 1;
+}
+.appt-info h4 {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 0.25rem;
+}
+.appt-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+    line-height: 1.5;
+}
+.appt-info .label {
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-top: 0.5rem;
+}
+.appt-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+@media(min-width: 768px) {
+    .appt-actions {
+        margin-top: 0;
+        margin-left: 1.5rem;
+        width: 180px;
+        flex-shrink: 0;
+        justify-content: flex-end;
+    }
+}
+.btn-appt {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border-color);
+    background: var(--white);
+    color: var(--text-light);
+    border-radius: 0.3rem;
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.btn-appt:hover {
+    background: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+.btn-appt.cancel:hover {
+    background: var(--danger);
+    border-color: var(--danger);
+}
+
+/* Profile Page */
+.profile-container {
+    max-width: 600px;
+    margin-bottom: 5rem;
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.profile-name {
+    font-size: 2rem;
+    color: var(--text-dark);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+.profile-section-title {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    text-decoration: underline;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+.profile-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 1rem 2rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.profile-label {
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+.profile-value {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+.profile-input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.25rem;
+    background: #f9fafb;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+}
+.profile-textarea {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.25rem;
+    background: #f9fafb;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    resize: none;
+}
+.profile-select {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.25rem;
+    background: #f9fafb;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+}
